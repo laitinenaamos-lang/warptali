@@ -1,0 +1,15 @@
+name: WarpTalisman
+version: 1.3.0
+main: com.example.warptalisman.WarpTalismanPlugin
+api-version: '1.21'
+description: Warp Talisman custom item that opens a destination GUI.
+softdepend: [CombatSystem]
+commands:
+  givewarptali:
+    description: Gives you a Warp Talisman.
+    usage: /givewarptali [player]
+    permission: warptalisman.give
+permissions:
+  warptalisman.give:
+    description: Allows /givewarptali
+    default: op
